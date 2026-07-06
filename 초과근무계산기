@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>공무원 초과근무수당 계산기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>공무원 초과근무수당 계산기</h1>
+
+<div class="card">
+
+<label>월 기본급(원)</label>
+<input type="number" id="salary" placeholder="예: 3200000">
+
+<label>월 소정근로시간</label>
+<input type="number" id="workHour" value="209">
+
+<label>시간외근무(시간)</label>
+<input type="number" id="otHour" value="0">
+
+<label>야간근무(시간)</label>
+<input type="number" id="nightHour" value="0">
+
+<label>휴일근무(시간)</label>
+<input type="number" id="holidayHour" value="0">
+
+<button onclick="calculate()">계산하기</button>
+
+</div>
+
+<div class="result">
+
+<h2>계산 결과</h2>
+
+<p>시간당 통상임금 : <span id="hourPay">0</span> 원</p>
+
+<p>시간외수당 : <span id="otPay">0</span> 원</p>
+
+<p>야간가산 : <span id="nightPay">0</span> 원</p>
+
+<p>휴일근무수당 : <span id="holidayPay">0</span> 원</p>
+
+<hr>
+
+<h2>총 지급액</h2>
+
+<h1 id="total">0 원</h1>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
